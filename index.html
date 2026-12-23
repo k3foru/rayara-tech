@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rayara Tech: enterprise automation, RPA and AI/ML engineering</title>
+<meta name="description" content="Rayara Tech decides which processes stay bots, get ML, or become agents, then builds them.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14161f">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.svg" alt="" width="36" height="36">Rayara Tech</a>
+    <button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+    <nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <img class="hero-photo" src="img/rails.jpg" width="2880" height="1800" alt="Railway tracks splitting into separate routes at sunset" fetchpriority="high">
+  <div class="wrap">
+    <h1><span>To Agentic</span> <small>or not to Agentic</small></h1>
+    <p>We decide which processes stay bots, get ML, or become agents.</p>
+    <a class="btn" href="#contact">Describe one process</a>
+  </div>
+</section>
+
+<section class="router" id="router" aria-labelledby="router-h">
+  <div class="pin">
+    <div class="wrap">
+      <div class="router-head">
+        <h2 id="router-h">One process, three routes</h2>
+        <div class="switches" role="group" aria-label="Choose a route">
+          <button type="button" data-go="0">Keep as RPA</button>
+          <button type="button" data-go="1">Augment with ML</button>
+          <button type="button" data-go="2">Go agentic</button>
+        </div>
+      </div>
+      <div class="map" id="map" aria-hidden="true"></div>
+      <div class="cases">
+        <article data-case="0"><h3>Keep as RPA</h3><p>Stable rules, structured input. Harden it and leave it alone.</p><p class="eg">Built: one scheduler service replacing 50 to 60 scheduled tasks.</p></article>
+        <article data-case="1"><h3>Augment with ML</h3><p>One step needs judgment. A model decides, and a person reviews low scores.</p><p class="eg">Built: claims extraction that calls a vision model only on fields that fail.</p></article>
+        <article data-case="2"><h3>Go agentic</h3><p>Reasoning across systems. Paid models only when confidence fails, every step logged.</p><p class="eg">Built: a collections decision rebuilt as planner and executor agents with memory.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services" aria-labelledby="services-h">
+  <div class="wrap">
+    <h2 id="services-h">Six ways to work with us</h2>
+    <ul class="services">
+      <li><h3>Automation assessment</h3><strong>2 weeks</strong><p>Every process rated keep, augment or agentic, with ROI, run cost and roadmap.</p></li>
+      <li><h3>RPA build and migration</h3><strong>4 to 12 weeks</strong><p>UiPath, Automation Anywhere, Power Automate or custom, with logging and handover.</p></li>
+      <li><h3>AI/ML inside automation</h3><strong>4 to 8 weeks</strong><p>Extraction, matching and prediction inside your bot, with human-review flags.</p></li>
+      <li><h3>Agentic workflows</h3><strong>6 to 12 weeks</strong><p>Planner and executor agents with memory and tool access.</p></li>
+      <li><h3>Enterprise integration</h3><strong>Scoped per system</strong><p>SAP GUI, ERP, APIs, queues and legacy connectors.</p></li>
+      <li><h3>Rescue and optimise</h3><strong>2 to 6 weeks</strong><p>Failing bots or runaway model spend: cause, fix, monitoring.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec proof" aria-labelledby="proof-h">
+  <div class="wrap">
+    <h2 id="proof-h">Measured on real claim forms</h2>
+    <div class="proof-grid">
+      <figure class="meter">
+        <div class="row"><span>OCR alone</span><i style="--w:7.7%"></i><b>7.7%</b></div>
+        <div class="row best"><span>Our pipeline</span><i style="--w:57.6%"></i><b>57.6%</b></div>
+        <figcaption>Extraction precision, 7.5 times better. CPU ran 3 to 4 times faster than GPU.</figcaption>
+      </figure>
+      <dl class="facts">
+        <div><dt>$0.00023</dt><dd>AI cost per page</dd></div>
+        <div><dt>75+</dt><dd>automations in 10+ countries</dd></div>
+        <div><dt>12+</dt><dd>enterprise clients, 6 industries</dd></div>
+      </dl>
+    </div>
+    <p class="platform"><b>Governed AP platform.</b> 14 services, 3 trust zones, PII tokenized before it leaves, hash-chained audit ledger, four jurisdictions.</p>
+  </div>
+</section>
+
+<section class="sec" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="work-head">
+      <h2 id="work-h">Built over two decades</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter work by area" hidden>
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="fin" aria-pressed="false">Banking and finance</button>
+        <button type="button" data-f="doc" aria-pressed="false">Documents</button>
+        <button type="button" data-f="ops" aria-pressed="false">Operations and logistics</button>
+      </div>
+    </div>
+    <ul class="work">
+      <li data-a="doc"><h3>Claims extraction at scale</h3><p>OCR first, a vision model only on fields that fail.</p></li>
+      <li data-a="ops"><h3>One scheduler to replace 50 to 60</h3><p>A YAML-driven Windows Service with retries and monitoring.</p></li>
+      <li data-a="fin"><h3>Payment-to-customer matching</h3><p>Wire and ACH payments matched with embeddings and reranking.</p></li>
+      <li data-a="fin"><h3>GL-code prediction that learns</h3><p>Retrained from reviewer corrections.</p></li>
+      <li data-a="doc"><h3>Multilingual invoices</h3><p>Chinese and Japanese invoices, translated with layout kept.</p></li>
+      <li data-a="fin"><h3>Desktop SAP automation for AP</h3><p>Exceptions numbered and routed to people.</p></li>
+      <li data-a="ops"><h3>Delivery-proof reconciliation</h3><p>EDI, goods receipts and barcode proof of delivery, matched.</p></li>
+      <li data-a="ops"><h3>Ratings team workflows</h3><p>Dispute email, corporate hierarchies and loan data.</p></li>
+      <li data-a="doc"><h3>Loan-document scrutiny</h3><p>ID and loan checks, then automated bank portal uploads.</p></li>
+      <li data-a="fin"><h3>Collections: four generations</h3><p>From fixed rules to local LLMs to planner and executor agents.</p></li>
+    </ul>
+    <p class="note">Client names are withheld; details under NDA. Delivered by the founder in prior roles.</p>
+  </div>
+</section>
+
+<section class="sec steps-sec" aria-labelledby="process-h">
+  <div class="wrap">
+    <h2 id="process-h">Four stops, fixed quotes</h2>
+    <ol class="steps">
+      <li><h3>Brief and call</h3><strong>Day 1 to 3</strong><p>30 minutes on scope and success measures.</p></li>
+      <li><h3>Assess</h3><strong>Week 1 to 2</strong><p>Keep, augment or agentic, with a cost estimate.</p></li>
+      <li><h3>Build</h3><strong>Week 2 to 10</strong><p>Working demos, tests and an audit trail.</p></li>
+      <li><h3>Launch and run</h3><strong>Ongoing</strong><p>Handover, or a monthly retainer.</p></li>
+    </ol>
+    <div class="faq">
+      <details><summary>Who owns the code?</summary><p>You do, bots included.</p></details>
+      <details><summary>Do we replace our RPA platform?</summary><p>No. Keep the bots that work.</p></details>
+      <details><summary>Is our data safe?</summary><p>It stays in your environment where required. PII is masked before any external model, and agent actions are logged.</p></details>
+      <details><summary>Are you an RPA firm yourself?</summary><p>We also white-label and subcontract: we build under your brand and methodology, with clean IP.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" aria-labelledby="about-h">
+  <div class="wrap split">
+    <img class="portrait" src="img/kiran.jpg" width="1023" height="1537" alt="Kiran Kumar" loading="lazy">
+    <div>
+    <h2 id="about-h">Kiran Kumar</h2>
+    <p>Two decades in automation, RPA and AI/ML, most recently as technical architect on a multi-tenant procure-to-pay platform. Based in Bangalore, with working hours that overlap UK, EU, Gulf and US East Coast teams.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="contact-h">What should we automate?</h2>
+      <p>Pick one process you are unsure about. An assessment takes two weeks.</p>
+      <p>Or email <a href="mailto:k3foru@gmail.com">k3foru@gmail.com</a>. We reply within 24 hours.</p>
+    </div>
+    <form id="brief" novalidate>
+      <label class="wide">I need help with
+        <select name="type" required>
+          <option value="">Choose</option>
+          <option>Assessment: bot, smarter bot or agent?</option>
+          <option>New RPA build or migration</option>
+          <option>AI/ML inside existing automation</option>
+          <option>Agentic workflow</option>
+          <option>Enterprise / SAP integration</option>
+          <option>Fixing or optimising existing bots</option>
+          <option>Partnership / white-label delivery</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label class="wide">Tell us about the process<textarea name="details" rows="3" required placeholder="Process, systems, what goes wrong today"></textarea></label>
+      <label>Timeline<select name="timeline"><option>Not sure yet</option><option>Within 1 month</option><option>1 to 3 months</option><option>3+ months</option></select></label>
+      <label>Budget range (optional)<select name="budget"><option>Prefer to discuss</option><option>Under $5k</option><option>$5k to $15k</option><option>$15k to $50k</option><option>$50k+</option></select></label>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Company<input name="company" autocomplete="organization"></label>
+      <label>Time zone or country<input name="zone" placeholder="UK, Dubai, US East"></label>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="foot wide"><p id="msg" role="status">Opens your email app. Nothing is stored here.</p><button class="btn" type="submit">Email this brief</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Rayara Tech. Bangalore, India.</p>
+    <p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Vienna_U-Bahn_-_U4_metro_line-Type_V_arriving_far_ar_16to10_PNr%C2%B01177.jpg">D-Kuru, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized and cropped.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
